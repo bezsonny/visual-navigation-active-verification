@@ -1,10 +1,11 @@
-# Підготовка до публікації GitHub → Zenodo
+# Публікація GitHub → Zenodo
 
-1. Поки не погоджено ліцензію та права на ваги/дані, створіть **Private** repository `visual-navigation-active-verification` (https://github.com/new). Не публікуйте вміст відкрито. Розпакуйте архів, завантажте його внутрішній вміст у корінь репозиторію, а не сам ZIP.
-2. Блокнот `01_Exploratory_Data_Analysis.ipynb` включено після очищення та перевірки синтаксису; повний повторний запуск не виконано. Повні тренувальні логи та точний архів даних залишаються поза пакетом. За необхідності визначте законний спосіб публікації ваг моделі та підготовленого набору.
-3. Автор ПЗ за підтвердженням користувача: Vitalii Bezsonnyi, ORCID 0000-0001-8089-7724. Погодьте ліцензію та права на публікацію. AGPL-3.0 — кандидат з урахуванням Ultralytics; не вважайте її вже затвердженою. Перевірте обов'язок надавати ваги та повний відповідний вихідний код. Після погодження оновіть версію в `CITATION.cff` до `1.0.0`, додайте `LICENSE`, вилучіть статус release candidate та `LICENSE_PENDING.md`.
-4. Після дозволу на оприлюднення зробіть репозиторій Public. Увійдіть у Zenodo, підключіть GitHub: https://help.zenodo.org/docs/github/enable-repository/ . Увімкніть архівування конкретного репозиторію **до** створення релізу.
-5. Створіть GitHub Release, тег `v1.0.0`, назва `Master's thesis research software — v1.0.0`. Після архівування перевірте запис Zenodo, авторів, ліцензію, файли та DOI конкретної версії: https://help.zenodo.org/docs/github/archive-software/github-upload/ .
-6. Після фактичної публікації передайте URL GitHub і DOI версії для внесення у диплом та презентацію. Не вписуйте вигадані DOI.
+Автор програмного забезпечення: Vitalii Bezsonnyi, ORCID 0000-0001-8089-7724. Автор підтвердив права на оприлюднення коду та погодив GNU AGPL v3.0. Для авторського коду застосовано AGPL-3.0-only; ліцензії сторонніх даних не змінено (див. NOTICE.md та DATA_SOURCES.md).
 
-Поля Zenodo: Resource type = Software; Title = Visual Navigation to a Target Object with Active Recognition Verification and Uncertainty Estimation; Version = 1.0.0; Creators = Bezsonnyi, Vitalii (ORCID 0000-0001-8089-7724); License = погоджена ліцензія; Description = README; Keywords = computer vision, object detection, uncertainty estimation, confidence calibration, active verification, visual navigation, reproducibility. Related identifier: 10.32620/PI.26.t4 (DOI збірника, а не окремих тез).
+1. Замініть документацію, LICENSE, CITATION.cff, .zenodo.json та SHA256SUMS.txt файлами версії 1.0.0. Видаліть застарілий LICENSE_PENDING.md. Збережіть структуру репозиторію та перевірте контрольні суми всіх файлів зі списку. Не змінюйте зафіксовані протоколи і результати.
+2. Повний повторний запуск навчання та підготовки даних не здійснювався. Ваги моделей і повний архів вихідних даних не включено. Переконайтеся, що оприлюднення всіх матеріалів дозволене; точну ревізію вихідного набору даних не встановлено. Якщо виникає сумнів щодо права на конкретний сторонній матеріал, не публікуйте його до з'ясування умов.
+3. Після перевірки приватного репозиторію та готовності до оприлюднення переведіть його в Public. Підключіть GitHub до Zenodo та ввімкніть архівування цього репозиторію до створення релізу: https://help.zenodo.org/docs/github/enable-repository/ .
+4. Створіть GitHub Release з тегом v1.0.0 і назвою Research software and reproducibility materials — v1.0.0. Перевірте сформований Zenodo запис, файли, авторство, ORCID, версію та ліцензію (AGPL-3.0-only для коду). Інструкція: https://help.zenodo.org/docs/github/archive-software/github-upload/ .
+5. Використайте фактичний DOI конкретної версії для цитування в дипломі. DOI збірника тез 10.32620/PI.26.t4 є пов'язаним джерелом, а не DOI програмного забезпечення.
+
+Метадані .zenodo.json підготовлено для майбутнього відкритого релізу. Якщо запис ще не створений, DOI не зазначається.

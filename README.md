@@ -1,6 +1,6 @@
 # Visual Navigation to a Target Object with Active Recognition Verification and Uncertainty Estimation
 
-**Release candidate — private review only.** This package supports a master's thesis in Computer Science (F3), Kharkiv National University of Radio Electronics. It contains research notebooks and archived experiment outputs, not a deployed UAV controller. No physical flight, new independent camera views, or measured end-to-end acceleration were demonstrated.
+**Version 1.0.0 — research software and archived experimental results.** This package supports a master's thesis in Computer Science (F3), Kharkiv National University of Radio Electronics. It contains research notebooks and archived experiment outputs, not a deployed UAV controller. No physical flight, new independent camera views, or measured end-to-end acceleration were demonstrated.
 
 ## Method
 YOLO11n (640 input) produces initial detections; a logistic calibrator estimates correctness. Intermediate candidates (0.15 ≤ calibrated score < 0.65) are checked using two fixed, dependent virtual crops (960 and 640 pixels) and logistic models M0–M2. AV stops after M1 when a threshold is reached; unavailable required views or intermediate final scores remain uncertain. Initial boxes are kept.
@@ -16,7 +16,7 @@ The audit recalculates logistic scores and AV decisions from archived features, 
 - `notebooks/`: cleared and path-parameterized copies of the original E01–E10 Colab workflows and notebook 01 for dataset exploration and preparation.
 - `configs/`: original immutable E09 frozen protocol.
 - `data/`: original group/split manifests, four example images/labels.
-- `results/`: preserved E05–E10 tables, archived E08–E10 results; E05 includes comparisons for E02–E04, not all E01–E04 training logs.
+- `results/`: preserved E05–E10 tables, including extracted E08–E10 results; E05 includes comparisons for E02–E04, not all E01–E04 training logs.
 - `figures/`: archived plots and thesis example panels.
 - `scripts/`: CPU audit and workspace preparation helpers.
 - `docs/`: reproduction and release notes.
@@ -41,4 +41,11 @@ The gain over equal-acceptance B4 is three TP in E10, but AV has two fewer TP in
 Proceedings DOI (volume, not individual abstracts): https://doi.org/10.32620/PI.26.t4 . These abstracts present conceptual work before the final E01–E10 results.
 
 ## License and citation
-See `LICENSE_PENDING.md`, `DATA_SOURCES.md`, and `CITATION.cff`. Software author: Vitalii Bezsonnyi (https://orcid.org/0000-0001-8089-7724), as confirmed by the author. No DOI has been assigned; public licensing remains pending. Do not publish publicly yet.
+
+Copyright (C) 2026 Vitalii Bezsonnyi.
+
+The author's research software (notebooks and scripts) is licensed under the GNU Affero General Public License, version 3 only (`AGPL-3.0-only`); see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Third-party software, source data and derived materials retain their applicable terms; see [DATA_SOURCES.md](DATA_SOURCES.md). The software license does not relicense third-party data. No model weights or complete image dataset are distributed in this release.
+
+Author: Vitalii Bezsonnyi ([ORCID 0000-0001-8089-7724](https://orcid.org/0000-0001-8089-7724)). Cite the versioned software using [CITATION.cff](CITATION.cff). Repository: https://github.com/bezsonny/visual-navigation-active-verification. Cite the version-specific Zenodo DOI once it is assigned; no DOI is claimed in this pre-publication package.
+
+For limitations and exact reconstruction requirements, see [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md). For changes in this release, see [CHANGELOG.md](CHANGELOG.md).
