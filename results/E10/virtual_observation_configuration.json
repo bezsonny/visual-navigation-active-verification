@@ -1,0 +1,7 @@
+{
+  "protocol_sha256": "8da6c1390882f2559037eb6ad4eaf7a70062bc5553de6d4900adf6945b9cd758",
+  "candidates_sha256": "e025165265d5d3f49a2f69ceb1da42c61656b8348ef66697590d1acf732b26bc",
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.220"
+}

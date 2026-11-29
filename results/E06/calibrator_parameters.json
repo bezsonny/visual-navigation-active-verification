@@ -1,0 +1,9 @@
+{
+  "a": 1.3686399775548053,
+  "b": 1.1119451419198219,
+  "match_iou": 0.5,
+  "confidence_min": 0.001,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "logit_epsilon": 1e-06
+}

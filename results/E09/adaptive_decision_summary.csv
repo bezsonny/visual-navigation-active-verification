@@ -1,0 +1,4 @@
+﻿decision,Initial_FP,Initial_TP,Total,Correct_fraction
+accepted,43,97,140,0.6928571428571428
+rejected,497,118,615,0.191869918699187
+uncertain,999,620,1619,0.38295243977764054

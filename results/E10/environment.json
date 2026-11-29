@@ -1,0 +1,12 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.220",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "opencv": "4.14.0",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "protocol_sha256": "8da6c1390882f2559037eb6ad4eaf7a70062bc5553de6d4900adf6945b9cd758",
+  "created_at_utc": "2026-11-28T09:42:41.150152+00:00"
+}

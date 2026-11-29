@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.pt
+*.onnx
+*.safetensors
+workspace/
+_scratch/
+*.zip
+*.rar
+.DS_Store
+desktop.ini
+Thumbs.db

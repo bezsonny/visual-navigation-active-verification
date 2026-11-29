@@ -1,0 +1,12 @@
+{
+  "Python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "PyTorch": "2.14.1+cu130",
+  "Ultralytics": "8.4.220",
+  "CUDA": "13.0",
+  "GPU": "Tesla T4",
+  "VRAM_GiB": 14.56,
+  "batch": 1,
+  "conf": 0.001,
+  "half": false,
+  "split": "val"
+}
