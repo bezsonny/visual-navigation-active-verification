@@ -1,0 +1,190 @@
+{
+  "experiment": "E10_Independent_Test_v1",
+  "detector": "YOLO11n",
+  "weights": "/content/drive/MyDrive/Master_Thesis_UAV/04_models/E02_YOLO11n_640_best.pt",
+  "split": "test",
+  "expected_test_images": 287,
+  "expected_test_gt": 1331,
+  "imgsz": 640,
+  "confidence_min": 0.001,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "half": false,
+  "rect": false,
+  "augment": false,
+  "tau_low": 0.15,
+  "tau_high": 0.65,
+  "raw_baseline_threshold": 0.16,
+  "calibrated_baseline_threshold": 0.22,
+  "view_sizes": [
+    960,
+    640
+  ],
+  "view_match_iou": 0.3,
+  "evaluation_match_iou": 0.5,
+  "logit_epsilon": 1e-06,
+  "max_additional_views": 2,
+  "calibrator": {
+    "a": 1.3686399775548053,
+    "b": 1.1119451419198219,
+    "match_iou": 0.5,
+    "confidence_min": 0.001,
+    "nms_iou": 0.7,
+    "max_det": 300,
+    "logit_epsilon": 1e-06
+  },
+  "verification_models": {
+    "M0": {
+      "features": [
+        "s0"
+      ],
+      "coefficients": [
+        1.5782120440900957
+      ],
+      "intercept": 1.4272815433096566,
+      "scaler_mean": [
+        -1.336555398645542
+      ],
+      "scaler_scale": [
+        0.4934086717669551
+      ],
+      "standardized_coefficients": [
+        0.7787035084411053
+      ],
+      "standardized_intercept": -0.6820862844263771,
+      "training_candidates": 2374,
+      "training_positive": 835,
+      "constant_features": []
+    },
+    "M1": {
+      "features": [
+        "s0",
+        "s960",
+        "match_iou_960",
+        "matched_960",
+        "view_available_960"
+      ],
+      "coefficients": [
+        1.5214536403078982,
+        0.03497728108301787,
+        0.8897288107790419,
+        0.0,
+        0.0
+      ],
+      "intercept": 0.6247905674279193,
+      "scaler_mean": [
+        -1.336555398645542,
+        -1.5389965649068247,
+        0.8761615762144942,
+        1.0,
+        1.0
+      ],
+      "scaler_scale": [
+        0.4934086717669551,
+        1.0985945570329734,
+        0.06216230803536399,
+        1.0,
+        1.0
+      ],
+      "standardized_coefficients": [
+        0.7506984198193187,
+        0.03842585061761582,
+        0.05530759640358488,
+        0.0,
+        0.0
+      ],
+      "standardized_intercept": -0.683000227495447,
+      "training_candidates": 2374,
+      "training_positive": 835,
+      "constant_features": [
+        "matched_960",
+        "view_available_960"
+      ]
+    },
+    "M2": {
+      "features": [
+        "s0",
+        "s960",
+        "match_iou_960",
+        "matched_960",
+        "view_available_960",
+        "s640",
+        "match_iou_640",
+        "matched_640",
+        "view_available_640"
+      ],
+      "coefficients": [
+        1.5322166423663113,
+        0.06512558642620339,
+        0.6122751608615297,
+        0.0,
+        0.0,
+        -0.07201548493381489,
+        1.3624625402483561,
+        3.9330164082033465,
+        0.0
+      ],
+      "intercept": -4.278137441474367,
+      "scaler_mean": [
+        -1.336555398645542,
+        -1.5389965649068247,
+        0.8761615762144942,
+        1.0,
+        1.0,
+        -1.8063158654944362,
+        0.8381986966201003,
+        0.9991575400168492,
+        1.0
+      ],
+      "scaler_scale": [
+        0.4934086717669551,
+        1.0985945570329734,
+        0.06216230803536399,
+        1.0,
+        1.0,
+        1.6141151929845672,
+        0.08248157802195626,
+        0.02901293236347525,
+        1.0
+      ],
+      "standardized_coefficients": [
+        0.7560089783691852,
+        0.07154661477140754,
+        0.038060437151876444,
+        0.0,
+        0.0,
+        -0.11624128836182182,
+        0.1123780603154875,
+        0.11410833903564206,
+        0.0
+      ],
+      "standardized_intercept": -0.6880059128101872,
+      "training_candidates": 2374,
+      "training_positive": 835,
+      "constant_features": [
+        "matched_960",
+        "view_available_960",
+        "view_available_640"
+      ]
+    }
+  },
+  "training_source": "validation_candidates_only",
+  "keep_initial_bbox": true,
+  "matching_order": "descending_raw_confidence",
+  "uncertain_predictions_are_accepted": false,
+  "unavailable_view_policy": "uncertain_when_required_view_is_unavailable",
+  "missing_match_encoding": "same_as_E09_training",
+  "equal_acceptance_baseline": "same_high_confidence_predictions_plus_top_raw_middle_candidates_equal_to_AV_acceptance",
+  "test_threshold_optimization": false,
+  "seed": 42,
+  "sklearn_version": "1.6.1",
+  "numpy_version": "2.4.6",
+  "source_hashes": {
+    "E02_YOLO11n_640_best.pt": "cbc78882623fa66911783a9258e4aabe2870476f35b087f6b382cbf5ec61d9e1",
+    "calibrator_parameters.json": "7ece38e5796e3d194c4d08e966186dd839adf0bee794f8fb8eb0fc674e632c25",
+    "verification_features.csv": "7d93d9bc0fb0e397074e4272c51b60f130463ded4422a7e928b9901e93b25043",
+    "predictions_with_uncertainty.csv": "b0ebfbe4e28fb373ebd4e1322c90004c878d7c7abd3bb02864baa46fc4d75a9b",
+    "virtual_observations.csv": "8e8465405280fc0ec5c038d874055cd8e6dcd28308871149aa6feba6e3c97629"
+  },
+  "frozen_at_utc": "2026-11-28T09:36:38.137078+00:00"
+}

@@ -1,0 +1,11 @@
+# Recorded E10 environment (GPU / Colab). Not a tested universal lockfile.
+# PyTorch/CUDA: select the matching wheel for your platform; see results/E10/environment.json.
+ultralytics==8.4.220
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+# Versions not captured in the archived environment:
+scipy
+matplotlib
+Pillow
+nbformat

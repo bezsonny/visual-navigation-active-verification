@@ -1,0 +1,3 @@
+Архів даних: /tmp/vn_example_check/02_processed_data/Waste_Dumpsites_YOLO_v1.zip 1084284 байтів
+Готово: /tmp/vn_example_check/05_results/E10_Real_Examples.zip 10 файлів
+PASS: visualization notebook executed on CPU; PNG files: 7

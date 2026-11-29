@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release when available."
+title: "Visual Navigation to a Target Object with Active Recognition Verification and Uncertainty Estimation"
+type: software
+version: "1.0.0-rc.1"
+authors:
+  - family-names: "Bezsonnyi"
+    given-names: "Vitalii"
+    orcid: "https://orcid.org/0000-0001-8089-7724"
+# Repository URL, approved license, release date and DOI will be added after confirmation.

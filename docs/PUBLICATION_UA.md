@@ -1,0 +1,10 @@
+# Підготовка до публікації GitHub → Zenodo
+
+1. Поки не погоджено ліцензію та права на ваги/дані, створіть **Private** repository `visual-navigation-active-verification` (https://github.com/new). Не публікуйте вміст відкрито. Розпакуйте архів, завантажте його внутрішній вміст у корінь репозиторію, а не сам ZIP.
+2. Блокнот `01_Exploratory_Data_Analysis.ipynb` включено після очищення та перевірки синтаксису; повний повторний запуск не виконано. Повні тренувальні логи та точний архів даних залишаються поза пакетом. За необхідності визначте законний спосіб публікації ваг моделі та підготовленого набору.
+3. Автор ПЗ за підтвердженням користувача: Vitalii Bezsonnyi, ORCID 0000-0001-8089-7724. Погодьте ліцензію та права на публікацію. AGPL-3.0 — кандидат з урахуванням Ultralytics; не вважайте її вже затвердженою. Перевірте обов'язок надавати ваги та повний відповідний вихідний код. Після погодження оновіть версію в `CITATION.cff` до `1.0.0`, додайте `LICENSE`, вилучіть статус release candidate та `LICENSE_PENDING.md`.
+4. Після дозволу на оприлюднення зробіть репозиторій Public. Увійдіть у Zenodo, підключіть GitHub: https://help.zenodo.org/docs/github/enable-repository/ . Увімкніть архівування конкретного репозиторію **до** створення релізу.
+5. Створіть GitHub Release, тег `v1.0.0`, назва `Master's thesis research software — v1.0.0`. Після архівування перевірте запис Zenodo, авторів, ліцензію, файли та DOI конкретної версії: https://help.zenodo.org/docs/github/archive-software/github-upload/ .
+6. Після фактичної публікації передайте URL GitHub і DOI версії для внесення у диплом та презентацію. Не вписуйте вигадані DOI.
+
+Поля Zenodo: Resource type = Software; Title = Visual Navigation to a Target Object with Active Recognition Verification and Uncertainty Estimation; Version = 1.0.0; Creators = Bezsonnyi, Vitalii (ORCID 0000-0001-8089-7724); License = погоджена ліцензія; Description = README; Keywords = computer vision, object detection, uncertainty estimation, confidence calibration, active verification, visual navigation, reproducibility. Related identifier: 10.32620/PI.26.t4 (DOI збірника, а не окремих тез).

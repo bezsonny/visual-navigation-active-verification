@@ -1,0 +1,46 @@
+[
+  {
+    "notebook": "notebooks/01_Exploratory_Data_Analysis.ipynb",
+    "original_cells": 34,
+    "path_modified_cells": 6,
+    "syntax_issues_after_removing_magics": [],
+    "original_sha256": "3a772c410c5cbb23e21707506712ba74fdc7cb8d0a636b71cb7964a64dce5d90",
+    "additional_changes": "Outputs and session metadata cleared. Raw archives not supplied; no end-to-end execution."
+  },
+  {
+    "notebook": "notebooks/02_Detector_Training.ipynb",
+    "original_cells": 40,
+    "path_modified_cells": 3,
+    "syntax_issues_after_removing_magics": [],
+    "original_sha256": "7c369ea479aad1a29963a1a50a42b45ef13fad2f18c6edc879a1444427fb7781"
+  },
+  {
+    "notebook": "notebooks/04_Virtual_Navigation_Continuation.ipynb",
+    "original_cells": 29,
+    "path_modified_cells": 4,
+    "syntax_issues_after_removing_magics": [],
+    "original_sha256": "5573781a0d397daef889ebdb2534658d0350c102553255ab5b78b8098e4f80a9"
+  },
+  {
+    "notebook": "notebooks/05_Independent_Test_E10.ipynb",
+    "original_cells": 24,
+    "path_modified_cells": 2,
+    "syntax_issues_after_removing_magics": [],
+    "original_sha256": "1aff15c3318b7b71d729004f71577315c71bccf4eb542e85514904bd5683bade"
+  },
+  {
+    "notebook": "notebooks/06_E10_Real_Examples.ipynb",
+    "original_cells": 6,
+    "path_modified_cells": 1,
+    "syntax_issues_after_removing_magics": [],
+    "original_sha256": "c6d9bc4230eca37a4fabe7ed81703c921245793254ed6aed4d51fb9cfd33e19b",
+    "additional_changes": "Optional Colab mount and result download; CPU execution of all code cells verified with four-image example ZIP."
+  },
+  {
+    "notebook": "notebooks/historical/04_Virtual_Navigation.ipynb",
+    "original_cells": 2,
+    "path_modified_cells": 1,
+    "syntax_issues_after_removing_magics": [],
+    "original_sha256": "dd172654b55b4c4ee6063376cf3386a6694eff811dba80abafba5eecb26f4ac7"
+  }
+]

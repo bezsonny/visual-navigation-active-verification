@@ -1,0 +1,5 @@
+PASS: frozen protocol and four archived source hashes (weights not included).
+PASS: 49,578 calibrated predictions; 1,527 verification candidates; M0–M2 scores and all AV decisions; 2,833 planned views.
+PASS: selection IDs and archived matching-derived metrics for all eight methods.
+AV: TP=306, FP=93, FN=1025, F1=0.353757; planned-view reduction=7.24%
+LIMITATION: no fresh inference, full independent ground-truth rematching, or weight verification.
