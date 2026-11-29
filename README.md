@@ -1,5 +1,7 @@
 # Visual Navigation to a Target Object with Active Recognition Verification and Uncertainty Estimation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24656454.svg)](https://doi.org/10.5281/zenodo.24656454)
+
 **Version 1.0.0 — research software and archived experimental results.** This package supports a master's thesis in Computer Science (F3), Kharkiv National University of Radio Electronics. It contains research notebooks and archived experiment outputs, not a deployed UAV controller. No physical flight, new independent camera views, or measured end-to-end acceleration were demonstrated.
 
 ## Method
@@ -46,6 +48,6 @@ Copyright (C) 2026 Vitalii Bezsonnyi.
 
 The author's research software (notebooks and scripts) is licensed under the GNU Affero General Public License, version 3 only (`AGPL-3.0-only`); see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Third-party software, source data and derived materials retain their applicable terms; see [DATA_SOURCES.md](DATA_SOURCES.md). The software license does not relicense third-party data. No model weights or complete image dataset are distributed in this release.
 
-Author: Vitalii Bezsonnyi ([ORCID 0000-0001-8089-7724](https://orcid.org/0000-0001-8089-7724)). Cite the versioned software using [CITATION.cff](CITATION.cff). Repository: https://github.com/bezsonny/visual-navigation-active-verification. Cite the version-specific Zenodo DOI once it is assigned; no DOI is claimed in this pre-publication package.
+Author: Vitalii Bezsonnyi ([ORCID 0000-0001-8089-7724](https://orcid.org/0000-0001-8089-7724)). Cite the versioned software using [CITATION.cff](CITATION.cff). Repository: https://github.com/bezsonny/visual-navigation-active-verification. Archived software (version 1.0.0): https://doi.org/10.5281/zenodo.24656454. Concept DOI (all versions): https://doi.org/10.5281/zenodo.24656453. The tag `v1.0.0` and the archived release remain unchanged; these links were added to the `main` branch after publication.
 
 For limitations and exact reconstruction requirements, see [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md). For changes in this release, see [CHANGELOG.md](CHANGELOG.md).
